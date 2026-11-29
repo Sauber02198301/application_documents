@@ -238,10 +238,10 @@ const pokerUI_function = {
 
     rollSettFunction(rollSet) {
         console.log(rollSet);
-        const {srcObject: srcSet = null, id_code, alt_text, classList, addClassList} = rollSet;
-        console.log(srcSet, id_code, alt_text, classList, addClassList);
+        const {srcObject, id_code, alt_text, classList, addClassList} = rollSet;
+        console.log(srcObject, id_code, alt_text, classList, addClassList);
 
-        if (!srcSet) {return};
+        if (!srcObject) {return};
 
         const createObject = {
             "createElement": "img",
@@ -249,7 +249,7 @@ const pokerUI_function = {
             "addClassList": addClassList,
             "alt_text": alt_text,
             "id_code": id_code,
-            "srcObject": srcSet
+            "srcObject": srcObject
         };
         console.log(createObject);
         return structuredClone(createObject);

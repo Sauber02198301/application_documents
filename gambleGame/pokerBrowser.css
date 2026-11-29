@@ -39,22 +39,19 @@
 
 .browserPokerArea {
     grid-template-columns: 200px 200px 200px 200px 200px;
-    grid-template-rows: minmax(0,1fr);
+    grid-template-rows: minmax(0, 1fr);
     justify-content: space-evenly;
 }
 
 .browserRollSettings {
     height: 460px;
     overflow-x: auto;
-    scroll-behavior: smooth;
     gap: 0.5em;
 }
 
-.rollStyle{ 
+.rollStyle {
     background-color: #f0f8ff;
 }
-
-
 
 .browserPoker_footer {
     align-items: center;
@@ -63,4 +60,30 @@
 
 .pokerFooterStyle {
     background-color: #000000d0;
+}
+
+.controlGameBox_two {
+    gap: 1em;
+    justify-content: space-around;
+}
+
+.introductionBox_browser {
+    gap: 1em;
+}
+
+.pokerGameBtn_browser {
+    border-radius: 100px;
+}
+
+.textGameBtn_browser {
+    font-size: 1.855rem;
+    letter-spacing: 8px;
+    padding: 0.155em;
+}
+
+.introductionText {
+    color: #e59600;
+    font-size: 2.155rem;
+    letter-spacing: 8px;
+    padding: 0.155em;
 }

@@ -5,6 +5,7 @@ const libraryList = {
     "UI_DISPLAY_area": UI_DISPLAY_area,
     "creatorTextArea": creatorTextArea,
     "pokerUI_function": pokerUI_function,
+    "pokerGameStart": pokerGameStart
 };
 
 const control_UI_engine = {
@@ -78,8 +79,11 @@ const control_UI_engine = {
             this.appendChild_function(parentDom, htmlDOM);
 
             if (functionName && functionEvent) {
+                if (!libraryList[functionName] || !libraryList[functionName][functionEvent]) { return; };
                 if (typeof libraryList[functionName][functionEvent] === 'function') {
                     copyChildren = libraryList[functionName][functionEvent](UI_DisplayActive, booleanValue || htmlDOM || null);
+                } else {
+
                 };
             };
             if (!copyChildren) { return };

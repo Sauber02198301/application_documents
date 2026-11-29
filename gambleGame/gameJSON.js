@@ -94,63 +94,63 @@ const mainData = {
         ],
 
         "rollerOne": [
-            { "srcObject": "game_img/poker_cards/picTwo.png", "id_code": "picTwo", "alt_text": "Pik Zwei", "classList": [""], "addClassList": [""] }, // picTwo
-            { "srcObject": "game_img/poker_cards/heartThree.png", "id_code": "heartThree", "alt_text": "Herz Drei", "classList": [""], "addClassList": [""] }, // heartThree
-            { "srcObject": "gambleGame/game_img/poker_cards/crossAce.png", "id_code": "crossAce", "alt_text": "Kreuz Ass", "classList": [""], "addClassList": [""] }, // crossAce
-            { "srcObject": "game_img/poker_cards/caroFive.png", "id_code": "caroFive", "alt_text": "Karo Fuenf", "classList": [""], "addClassList": [""] }, // caroFive
-            { "srcObject": "game_img/poker_cards/picSix.png", "id_code": "picSix", "alt_text": "Pik Sechs", "classList": [""], "addClassList": [""] }, // picSix
-            { "srcObject": "game_img/poker_cards/heartSeven.png", "id_code": "heartSeven", "alt_text": "Herz Sieben", "classList": [""], "addClassList": [""] }, // heartSeven
-            { "srcObject": "game_img/poker_cards/joker.png", "id_code": "jokerOne", "alt_text": "Jocker", "classList": [""], "addClassList": [""] }, // jocker
-            { "srcObject": "game_img/poker_cards/caroNine.png", "id_code": "caroNine", "alt_text": "karo Neun", "classList": [""], "addClassList": [""] }, // karoNine
-            { "srcObject": "game_img/poker_cards/picTen.png", "id_code": "picTen", "alt_text": "Pic Zehn", "classList": [""], "addClassList": [""] }, // picTen
-            { "srcObject": "game_img/poker_cards/jack_heart_card.png", "id_code": "heartJack", "alt_text": "HerzBube", "classList": [""], "addClassList": [""] }, //jackHeart
-            { "emptyCont": null }, // emptyContainer
-            { "srcObject": "game_img/poker_cards/caroKIng.png", "id_code": "caroKing", "alt_text": "Karo Koenig", "classList": [""], "addClassList": [""] } // picTen
+            { "srcObject": "game_img/poker_cards/picTwo.png", "id_code": "picTwo", "alt_text": "Pik Zwei", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // picTwo
+            { "srcObject": "game_img/poker_cards/heartThree.png", "id_code": "heartThree", "alt_text": "Herz Drei", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // heartThree
+            { "srcObject": "game_img/poker_cards/crossAce.png", "id_code": "crossAce", "alt_text": "Kreuz Ass", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // crossAce
+            { "srcObject": "game_img/poker_cards/caroFive.png", "id_code": "caroFive", "alt_text": "Karo Fuenf", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // caroFive
+            { "srcObject": "game_img/poker_cards/picSix.png", "id_code": "picSix", "alt_text": "Pik Sechs", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // picSix
+            { "srcObject": "game_img/poker_cards/heartSeven.png", "id_code": "heartSeven", "alt_text": "Herz Sieben", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // heartSeven
+            { "srcObject": "game_img/poker_cards/joker.png", "id_code": "jokerOne", "alt_text": "Jocker", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // jocker
+            { "srcObject": "game_img/poker_cards/caroNine.png", "id_code": "caroNine", "alt_text": "karo Neun", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // karoNine
+            { "srcObject": "game_img/poker_cards/picTen.png", "id_code": "picTen", "alt_text": "Pic Zehn", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, // picTen
+            { "srcObject": "game_img/poker_cards/jack_heart_card.png", "id_code": "heartJack", "alt_text": "HerzBube", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }, //jackHeart
+            { "srcObject": null }, // emptyContainer
+            { "srcObject": "game_img/poker_cards/caroKIng.png", "id_code": "caroKing", "alt_text": "Karo Koenig", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] } // picTen
         ],
 
         "rollerTwo": [
-            { "srcObject": "game_img/poker_cards/heartTwo.png", "id_code": "heartTwo", "alt_text": "Herz Zwei", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/crossThree.png", "id_code": "crossThree", "alt_text": "Kreuz Drei", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/caroFour.png", "id_code": "caroFour", "alt_text": "Karo Vier", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/picFive.png", "id_code": "picFive", "alt_text": "Pik Fuenf", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/heartSix.png", "id_code": "heartSix", "alt_text": "Herz Sechs", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/crossSeven.png", "id_code": "crossSeven", "alt_text": "Kreuz Sieben", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/caroEight.png", "id_code": "caroEight", "alt_text": "Karo Acht", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/picNine.png", "id_code": "picNine", "alt_text": "Pik Neun", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/heartTen.png", "id_code": "heartTen", "alt_text": "Herz zehn", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/crossJack.png", "id_code": "crossJack", "alt_text": "Kreuz Bube", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/caro_Dame.png", "id_code": "caroDame", "alt_text": "Karo Dame", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/picKing.png", "id_code": "picKing", "alt_text": "Pik Koenig", "classList": [""], "addClassList": [""] }
+            { "srcObject": "game_img/poker_cards/heartTwo.png", "id_code": "heartTwo", "alt_text": "Herz Zwei", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/crossThree.png", "id_code": "crossThree", "alt_text": "Kreuz Drei", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/caroFour.png", "id_code": "caroFour", "alt_text": "Karo Vier", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/picFive.png", "id_code": "picFive", "alt_text": "Pik Fuenf", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/heartSix.png", "id_code": "heartSix", "alt_text": "Herz Sechs", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/crossSeven.png", "id_code": "crossSeven", "alt_text": "Kreuz Sieben", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/caroEight.png", "id_code": "caroEight", "alt_text": "Karo Acht", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/picNine.png", "id_code": "picNine", "alt_text": "Pik Neun", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/heartTen.png", "id_code": "heartTen", "alt_text": "Herz zehn", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/crossJack.png", "id_code": "crossJack", "alt_text": "Kreuz Bube", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/caro_Dame.png", "id_code": "caroDame", "alt_text": "Karo Dame", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/picKing.png", "id_code": "picKing", "alt_text": "Pik Koenig", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }
         ],
         "rollerThree": [
-            { "srcObject": "game_img/poker_cards/krossTwo.png", "id_code": "crossTwo", "alt_text": "Kreuz Zwei", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/caroThree.png", "id_code": "caroThree", "alt_text": "Karo Drei", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/picFour.png", "id_code": "picFour", "alt_text": "Pik Vier", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/heartAce.png", "id_code": "heartAce", "alt_text": "Herz Ass", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/crossSix.png", "id_code": "crossSix", "alt_text": "Kreuz Sechs", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/caroSeven.png", "id_code": "caroSeven", "alt_text": "Karo Sieben", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/picEight.png", "id_code": "picEight", "alt_text": "Pik Acht", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/joker.png", "id_code": "jokerTwo", "alt_text": "Joker", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/crossTen.png", "id_code": "crossTen", "alt_text": "Kreuz Zehn", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/caroJack.png", "id_code": "caroJack", "alt_text": "Karo Bube", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/pik_dame_final.png", "id_code": "picDame", "alt_text": "Pik Dame", "classList": [""], "addClassList": [""] },
-            { "emptyCont": null }
+            { "srcObject": "game_img/poker_cards/crossTwo.png", "id_code": "crossTwo", "alt_text": "Kreuz Zwei", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/caroThree.png", "id_code": "caroThree", "alt_text": "Karo Drei", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/picFour.png", "id_code": "picFour", "alt_text": "Pik Vier", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/heartAce.png", "id_code": "heartAce", "alt_text": "Herz Ass", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/crossSix.png", "id_code": "crossSix", "alt_text": "Kreuz Sechs", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/caroSeven.png", "id_code": "caroSeven", "alt_text": "Karo Sieben", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/picEight.png", "id_code": "picEight", "alt_text": "Pik Acht", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/joker.png", "id_code": "jokerTwo", "alt_text": "Joker", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/crossTen.png", "id_code": "crossTen", "alt_text": "Kreuz Zehn", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/caroJack.png", "id_code": "caroJack", "alt_text": "Karo Bube", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/pik_dame_final.png", "id_code": "picDame", "alt_text": "Pik Dame", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": null }
         ],
 
 
         "rollerFour": [
-            { "srcObject": "game_img/poker_cards/caroAce.png", "id_code": "caroAce", "alt_text": "Karo Ass", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/picThree.png", "id_code": "picThree", "alt_text": "Pik Drei", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/crossFour.png", "id_code": "crossFour", "alt_text": "Kreuz Vier", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/heartFive.png", "id_code": "heartFive", "alt_text": "Herz Fuenf", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/joker.png", "id_code": "jokerThree", "alt_text": "Joker", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/picSeven.png", "id_code": "picSeven", "alt_text": "Pik Sieben", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/crossEight.png", "id_code": "crossEight", "alt_text": "Kreuz Acht", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/heartNine.png", "id_code": "heartNine", "alt_text": "Herz Neun", "classList": [""], "addClassList": [""] },
-            { "emptyCont": null },
-            { "srcObject": "game_img/poker_cards/jack_pik.png", "id_code": "picJack", "alt_text": "Pik Bube", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/crossDame.png", "id_code": "crossDame", "alt_text": "Kreuz Dame", "classList": [""], "addClassList": [""] },
-            { "srcObject": "game_img/poker_cards/heart_king.png", "id_code": "heartKing", "alt_text": "Herz Koenig", "classList": [""], "addClassList": [""] }
+            { "srcObject": "game_img/poker_cards/caroAce.png", "id_code": "caroAce", "alt_text": "Karo Ass", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/picThree.png", "id_code": "picThree", "alt_text": "Pik Drei", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/crossFour.png", "id_code": "crossFour", "alt_text": "Kreuz Vier", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/heartFive.png", "id_code": "heartFive", "alt_text": "Herz Fuenf", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/joker.png", "id_code": "jokerThree", "alt_text": "Joker", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/picSeven.png", "id_code": "picSeven", "alt_text": "Pik Sieben", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/crossEight.png", "id_code": "crossEight", "alt_text": "Kreuz Acht", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/heartNine.png", "id_code": "heartNine", "alt_text": "Herz Neun", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": null },
+            { "srcObject": "game_img/poker_cards/jack_pik.png", "id_code": "picJack", "alt_text": "Pik Bube", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/crossDame.png", "id_code": "crossDame", "alt_text": "Kreuz Dame", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] },
+            { "srcObject": "game_img/poker_cards/heart_king.png", "id_code": "heartKing", "alt_text": "Herz Koenig", "classList": ["flex_row", "browserPokerCard", "mobilPokerCard"], "addClassList": ["pokerCardStyle"] }
         ]
     },
 
@@ -314,35 +314,132 @@ const mainData = {
                             "classList": ["flex_column", "browserRollSettings", "mobilRollSettings", "rollStyle"],
                             "addClassList": ["addSettings"],
                             "id_code": "roll_OneBox",
+                            "UI_DisplayActive": { "roll": "rollerOne", "libraryName": "pokerSet", "functionPokerEvent": "rollSettFunction", "rollActiveBoolean": "true" },
+                            "functionName": "pokerUI_function",
+                            "functionEvent": "checkInputFunction"
                         },
                         {
                             "createElement": "div",
                             "classList": ["flex_column", "browserRollSettings", "mobilRollSettings", "rollStyle"],
                             "addClassList": ["addSettings"],
                             "id_code": "roll_TwoBox",
+                            "UI_DisplayActive": { "roll": "rollerTwo", "libraryName": "pokerSet", "functionPokerEvent": "rollSettFunction", "rollActiveBoolean": "true" },
+                            "functionName": "pokerUI_function",
+                            "functionEvent": "checkInputFunction"
                         },
                         {
                             "createElement": "div",
                             "classList": ["flex_column", "browserRollSettings", "mobilRollSettings", "rollStyle"],
                             "addClassList": ["addSettings"],
                             "id_code": "roll_ThreeBox",
+                            "UI_DisplayActive": { "roll": "rollerThree", "libraryName": "pokerSet", "functionPokerEvent": "rollSettFunction", "rollActiveBoolean": "true" },
+                            "functionName": "pokerUI_function",
+                            "functionEvent": "checkInputFunction"
                         },
                         {
                             "createElement": "div",
                             "classList": ["flex_column", "browserRollSettings", "mobilRollSettings", "rollStyle"],
                             "addClassList": ["addSettings"],
                             "id_code": "roll_FourBox",
+                            "UI_DisplayActive": { "roll": "rollerFour", "libraryName": "pokerSet", "functionPokerEvent": "rollSettFunction", "rollActiveBoolean": "true" },
+                            "functionName": "pokerUI_function",
+                            "functionEvent": "checkInputFunction"
                         }
                     ]
 
                 },
                 {
                     "createElement": "footer",
-                    "classList": ["flex_column", "browserPoker_footer", "mobilPoker_footer"],
+                    "classList": ["flex_row", "browserPoker_footer", "mobilPoker_footer"],
                     "addClassList": ["pokerFooterStyle"],
-                    "id_code": "pokerFooter"
+                    "id_code": "pokerFooter",
+                    "children": [
+                        {
+                            "createElement": "div",
+                            "classList": ["flex_row", "gameBtn_section", "browserGameBtnSection", "mobilGameBtnSection"],
+                            "addClassList": ["controlGameBox_one"],
+                            "children": [
+                                {
+                                    "createElement": "button",
+                                    "classList": ["flex_row", "btn", "btn_secondary", "pokerGameBtn_browser", "pokerGameBtnMobil"],
+                                    "addClassList": ["gameBtnPokerStyle"],
+                                    "id_code": "btnStart",
+                                    "dataset": "eventBtnStart",
+                                    "children": [
+                                        {
+                                            "createElement": "span",
+                                            "classList": ["flex_row", "ewert-regular", "ewert_defaultSize", "textGameBtn_browser", "textGameBtn_mobil"],
+                                            "addClassList": ["textSettingStartBtn"],
+                                            "createText": "Start"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "createElement": "div",
+                            "classList": ["flex_row", "gameBtn_section", "browserGameBtnSection", "mobilGameBtnSection"],
+                            "addClassList": ["controlGameBox_two"],
+                            "children": [
+                                {
+                                    "createElement": "div",
+                                    "classList": ["flex_row", "introductionBox",],
+                                    "children": [
+                                        {
+                                            "createElement": "h3",
+                                            "classList": ["display_block", "ewert-regular", "ewert_defaultSize", "introductionText"],
+                                            "id_code": "introductionText_id",
+                                            "createText": "Einsatz"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "createElement": "div",
+                                    "classList": ["flex_row", "introductionBox", "introductionBox_browser", "introductionBox_mobil"],
+                                    "addClassList": ["setupBtn_box"],
+                                    "children": [
+                                        {
+                                            "createElement": "button",
+                                            "classList": ["flex_row", "btn", "btn_secondary", "pokerGameBtn_browser", "pokerGameBtnMobil"],
+                                            "addClassList": ["gameBtnPokerStyle"],
+                                            "id_code": "introduction_sub",
+                                            "dataset": "eventBtnStart",
+                                            "children": [
+                                                {
+                                                    "createElement": "span",
+                                                    "classList": ["flex_row", "ewert-regular", "ewert_defaultSize", "textGameBtn_browser", "textGameBtn_mobil"],
+                                                    "addClassList": ["textSettingStartBtn", "material-symbols-outlined"],
+                                                    "createText": "-"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "createElement": "button",
+                                            "classList": ["flex_row", "btn", "btn_secondary", "pokerGameBtn_browser", "pokerGameBtnMobil"],
+                                            "addClassList": ["gameBtnPokerStyle"],
+                                            "id_code": "introduction_add",
+                                            "dataset": "eventBtnStart",
+                                            "children": [
+                                                {
+                                                    "createElement": "span",
+                                                    "classList": ["flex_row", "ewert-regular", "ewert_defaultSize", "textGameBtn_browser", "textGameBtn_mobil"],
+                                                    "addClassList": ["textSettingStartBtn", "material-symbols-outlined"],
+                                                    "createText": "+"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
                 },
             ]
+        },
+        {
+            "UI_DisplayActive": { "UI_control": "activeGame", "active": true, "id_code": "addSettings" },
+            "functionName": "pokerGameStart",
+            "functionEvent": "initiationGame"
         }
     ],
 
