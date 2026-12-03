@@ -1,18 +1,15 @@
 .sideBarRight {
     background: #000000c9;
     align-items: center;
-    justify-content: center;
     grid-area: sideBarRight;
     flex-direction: column;
     z-index: 1;
 }
 
 .imgBox {
-    position: fixed;
-    overflow: hidden;
-    top: 0%;
-    height: 100%;
-    gap: 20px;
+    position: static;
+    margin-top: 1.5em;
+    gap: 1em;
     flex-direction: column;
     z-index: 0;
     transition: top 5s ease-in-out;
@@ -31,8 +28,4 @@
     padding: 10px;
     height: 100%;
     max-height: 13%;
-}
-
-.app_zero {
-    margin-top: 2em;
 }

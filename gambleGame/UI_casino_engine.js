@@ -55,11 +55,12 @@ const control_UI_engine = {
         if (!htmlTag) { return; }
         const htmlDOM = document.createElement(htmlTag);
         if (htmlDOM) { htmlDOM.classList = ''; };
+   
         return htmlDOM;
     },
 
     renderingEngine_UI(metaHTML_object, parentDom) {
-
+        console.log(typeof null);
         metaHTML_object.forEach((metaHTML_object) => {
 
             const { createElement: htmlTag = null, classList: classSet = null, addClassList = null, id_code = null, booleanValue = null, dataset: dataKey = null, id_name = null, children = null, srcObject = null, createText: text = null, UI_DisplayActive = null, functionName = null, functionEvent = null } = metaHTML_object;

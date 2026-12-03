@@ -1,29 +1,23 @@
 .about_section {
     padding: 0 0.5em;
-    margin: 0.5em 0.5em 0 0.5em;
-    padding-top: 0;
-    padding-bottom: 0;
-    margin-bottom: 0;
     flex-direction: column;
-    gap: 0.2em;
+    gap: 1.2em;
 }
 
 .header_aboutSection {
     justify-content: flex-start;
-    margin: 0.3em;
     flex-direction: row;
     align-items: center;
 }
 
 .about_boxOne {
     flex-direction: column;
-    margin: 0.5em;
     border-bottom: solid 1px #624d4d;
+    padding: 1.6em;
 }
 
 .header_aboutOneSection {
-    padding: 0.4em 0.4em 0;
-    margin: 0.4em 0.4em 0;
+    padding: 1.2em;
     flex-direction: row;
     align-items: center;
 }
@@ -36,7 +30,6 @@
 
 .about_h1_style {
     padding: 0.5em;
-    margin: 0.3em;
     box-sizing: border-box;
     border-radius: 10px;
     font-size: 2.5em;
@@ -50,7 +43,6 @@
 
 .about_h2_style {
     padding: 0.7em;
-    margin: 0.6em;
     border: solid 1px #000000b3;
     box-shadow: 5px 5px 5px 0px #000000, 7px 5px 11px 3px #ffffff8f, -6px -3px 9px 0px #ffffff8f, -2px 1px 20px 4px #ffffffc2, inset 4px 4px 15px 0px #000000, inset -11px -11px 32px 10px rgb(0 0 0 / 52%), inset -2px -3px 20px 1px #ffffffb5;
     background: #25121266;
@@ -68,7 +60,6 @@
     box-shadow: 5px 5px 5px 0px #00000080, inset 4px 4px 15px 0px #00000096, 5px 5px 15px 5px rgba(0, 0, 0, 0);
     max-width: 125ch;
     height: auto;
-    margin: 1.15em;
     padding: 0.9em 0.9em 1em 1.9em;
     flex-direction: column;
     /*overflow-y: auto;*/
@@ -92,11 +83,6 @@
     line-height: 1.65;
     word-spacing: 0.21rem;
     padding-right: 1em;
-}
-
-.lastAboutBoxOne {
-    padding-bottom: 0;
-    margin-bottom: 0;
 }
 
 .footerAnchorList {
