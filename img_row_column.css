@@ -4,7 +4,6 @@
     justify-self: center;
     height: 545px;
     /* Höhe dürfen nicht in prozent angegeben werden. Das kann verzehrungen verursachen. Dies kann das grössen verhältniss des parents beeinflussen.*/
-    max-width: 53%;
     border-radius: 1%;
     border-top-right-radius: 35px;
     border-bottom-left-radius: 35px;
@@ -23,12 +22,11 @@
     flex: 25%;
     max-width: 25%;
     flex-direction: column;
-    padding: 0 4px;
+    padding: 0 10px;
     gap: 1.1em;
 }
 
 .img_column {
-    margin-top: 0.1em;
     width: 100%;
     vertical-align: middle;
 }

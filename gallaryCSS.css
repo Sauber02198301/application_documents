@@ -1,12 +1,10 @@
 .mainContainerPhotoGallery {
     flex-direction: column;
     padding: 0.2em;
-    margin: 0.9em;
 }
 
 .headergallery {
     flex-direction: column;
-    margin: 0.5em;
     padding: 0.5em;
 }
 
@@ -28,7 +26,6 @@
     gap: 1em;
     align-items: flex-start;
     /* Dies verhindert das der Text die Gallery nach unten zieht. Frage wie kann ich mir daraus eine faustformel machen wann was sinvoll ist*/
-    margin: 0.6em;
     padding: 0.5em;
 }
 
@@ -42,8 +39,6 @@
 
 .scroll_sett {
     overflow-y: auto;
-    padding: 1.5em;
-    margin: 0.1em;
 }
 
 .repair_elektrik {

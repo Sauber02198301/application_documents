@@ -20,7 +20,6 @@
 
 .header_collapsible {
     flex-direction: column;
-    padding: 1em;
 }
 
 .headingCont {
@@ -52,7 +51,6 @@
     padding: 1.6em;
     overflow: hidden;
     transition: max-height 0.8s ease-in-out;
-    /*margin: 0.8em;*/
     gap: 1.4em;
     flex-direction: column;
 }
@@ -72,7 +70,7 @@
     border-bottom-left-radius: 75px;
     border-bottom-right-radius: 10px;
     border-top-left-radius: 10px;
-    padding: 1.5em;
+    padding: 2em;
 }
 
 .headerPortfolio {
@@ -83,7 +81,6 @@
     border-bottom-right-radius: 50px;
     border-top-right-radius: 10px;
     border-bottom-left-radius: 10px;
-    margin: 0.4em;
 }
 
 .photoPortfolio_section {
@@ -143,8 +140,8 @@
 
 .galleryBoxCollapsible {
     flex-direction: row;
-    margin: 1em;
-    padding: 0 0.5em;
+    padding: 1em;
+    gap: 1em;
     max-height: 0;
     overflow: hidden;
     transition: max-height 0.8s ease-in-out;
@@ -162,9 +159,6 @@
 .imgContainer {
     flex-direction: row;
     align-items: center;
-    padding: 0.5em;
-    margin: 0.6em;
-    margin-left: 1.2em;
     overflow-x: auto;
     overflow-y: hidden;
     scroll-snap-type: x mandatory;
@@ -185,7 +179,6 @@
 }
 
 .portfolioImg {
-    margin: 0.5em;
     flex: 0 0 100%;
     /* Jedes Bild nimmt exakt 100% der Containerbreite ein */
     width: 100%;
@@ -211,7 +204,6 @@
     height: 385px;
     overflow-y: auto;
     gap: 1em;
-    margin: 1.5em;
     padding: 1em;
 }
 
@@ -229,9 +221,7 @@
 }
 
 .header_area_style_h3 {
-    margin-top: 0.8em;
-    padding: 0.7em;
-    padding-left: 1.2em;
+    padding: 1em;
     font-size: 1rem;
     text-align: center;
 }
@@ -256,5 +246,4 @@
     flex-direction: column;
     gap: 1.2em;
     padding: 1em;
-    margin: 1em;
 }
