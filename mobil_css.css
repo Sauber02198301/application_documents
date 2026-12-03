@@ -20,10 +20,9 @@
     }
 
     .header_section {
-        position: sticky;
+        position: static;
         top: 0;
         grid-area: header_mobil;
-        min-width: 100%;
         z-index: 2;
     }
 
@@ -44,13 +43,14 @@
     }
 
     .img_header_section {
-        height: 113px;
+        height: 100px;
         padding: 0;
     }
 
     .img_sectionStyle {
         background-color: transparent;
         border: none;
+        padding: 1.5em;
     }
 
     .btn_primary {

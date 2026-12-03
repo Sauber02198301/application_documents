@@ -1,6 +1,6 @@
 .mainContainerPhotoGallery {
     flex-direction: column;
-    padding: 0.2em;
+    padding: 0.5em;
 }
 
 .headergallery {
@@ -26,7 +26,7 @@
     gap: 1em;
     align-items: flex-start;
     /* Dies verhindert das der Text die Gallery nach unten zieht. Frage wie kann ich mir daraus eine faustformel machen wann was sinvoll ist*/
-    padding: 0.5em;
+    padding: 1.5em;
 }
 
 .galleryTextContainer {
