@@ -41,12 +41,12 @@
     grid-template-columns: 200px 200px 200px 200px 200px;
     grid-template-rows: minmax(0, 1fr);
     justify-content: space-evenly;
+    align-items: center;
 }
 
 .browserRollSettings {
-    height: 460px;
+    height: 280px;
     overflow-x: auto;
-    gap: 0.5em;
 }
 
 .rollStyle {
