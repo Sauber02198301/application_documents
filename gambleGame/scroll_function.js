@@ -17,6 +17,15 @@ const pokerGameStart = {
             //console.log(this.rollContainer.scrollTop); // 2700
             //console.log(this.rollContainer.clientHeight); // 460
 
+            /*
+                this.rollContainer.contains => function's output to the console
+                this.rollContainer.contains('.pokerCardStyle') => scroll_function.js:27 Uncaught TypeError: Failed to execute 'contains' on 'Node': parameter 1 is not of type 'Node'. at HTMLDivElement.<anonymous> (scroll_function.js:27:44)
+                this.rollContainer.contains('pokerCardStyle') => scroll_function.js:28 Uncaught TypeError: Failed to execute 'contains' on 'Node': parameter 1 is not of type 'Node'. at HTMLDivElement.<anonymous> (scroll_function.js:28:44)
+                this.rollContainer.child.contains('pokerCardStyle')  => undefined
+                this.rollContainer.length => undefined
+            */
+
+            console.log(this.rollContainer.child.contains('pokerCardStyle'));
 
             if (this.rollContainer.scrollTop >= this.isoCard) {
                 if (this.card === null) {
