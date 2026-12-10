@@ -58,6 +58,24 @@ const pokerGameStart = {
 
 
             */
+            /*
+            * TODO – 11.12.2026
+            *
+            * - Startbutton in die Benutzeroberfläche integrieren.
+            * - Automatische Walzenrotation per Klick aktivieren.
+            * - Start- und Stoppverhalten kontrollieren.
+            * - Sichtbare Karte nach dem Stillstand ermitteln.
+            * - Kartenposition mit Modulo überprüfen.
+            * - Kartenanzahl dynamisch berücksichtigen.
+            *
+            * Später:
+            * - Automatische Rotation auf alle fünf Walzen übertragen.
+            * - Zufallsverhalten der einzelnen Walzen untersuchen.
+            * - Häufigkeitsverteilung der Karten überprüfen.
+            * - Ergebnisse mit der Kartenbibliothek abgleichen.
+            * - Spielauswertung implementieren.
+            */
+
             let cardZero = this.rollContainer.children[0];
             const maxCardLength = this.rollContainer.children.length;
 
