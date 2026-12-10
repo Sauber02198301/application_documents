@@ -6,7 +6,7 @@ const pokerGameStart = {
     rollContainer: null,
 
     counter: 0,
-    isoCard: 280,
+    isoCard: 0,
     card: null,
 
 
@@ -23,34 +23,67 @@ const pokerGameStart = {
                 this.rollContainer.contains('pokerCardStyle') => scroll_function.js:28 Uncaught TypeError: Failed to execute 'contains' on 'Node': parameter 1 is not of type 'Node'. at HTMLDivElement.<anonymous> (scroll_function.js:28:44)
                 this.rollContainer.child.contains('pokerCardStyle')  => undefined
                 this.rollContainer.length => undefined
-            */
+                this.rollContainer.children[0] => caroTwo
+                this.rollContainer.children[10] => kingKross
+                this.rollContainer.children[11] => undefined
+                this.rollContainer.children.length => 11
 
-            console.log(this.rollContainer.child.contains('pokerCardStyle'));
+                Mehrere möglichkeiten das erste element mit shift zu entfernen funktionieren nicht oder zum mindestens da man es einsehen kann. 
+
+                hier sind die roh daten wichtig ich muss eine unendliche drehbare koordination schafen brauche ich den zähler noch ja aber der soll dann nur noch die umdrehungen 
+                zählen und dann bei einer kompletten umrundung +1 gehen wieviel runden ich drehen lasse entscheide ich spontan. 
+
+                if (this.rollContainer.scrollTop >= this.isoCard) {
+                    if (this.card === null) {
+
+                        this.card += this.isoCard
+                        this.counter++;
+                        this.rollContainer.appendChild(cardZero);
+   
+                    } else {
+
+                        this.counter++;
+                        //if (this.counter === Number(maxCardLength)) { this.counter = 0; this.card = 280 };
+                        this.rollContainer.appendChild(cardZero);
+                    
+                    };
+           
+                    this.isoCard += this.card;
+                    if (this.isoCard === 2800) { this.isoCard = 280; };
+                } else {
+
+                };
+
+                der hat 73 umdrehungen gemacht das heist 10 card 73 / 10 mit floor = 7 es wird die kreuz 9 angezeigt
+
+
+            */
+            let cardZero = this.rollContainer.children[0];
+            const maxCardLength = this.rollContainer.children.length;
+
+            // ich habe cardZero erschaffen das er die erste position nimmt 
 
             if (this.rollContainer.scrollTop >= this.isoCard) {
                 if (this.card === null) {
+
                     this.card += this.isoCard
-                    console.log(this.card)
                     this.counter++;
-                    console.log(this.counter);
-                    console.log(this.isoCard);
+                    this.rollContainer.appendChild(cardZero);
+
                 } else {
 
-
                     this.counter++;
-                    console.log(this.counter);
-                    console.log(this.isoCard);
+                    //if (this.counter === Number(maxCardLength)) { this.counter = 0; this.card = 280 };
+                    console.log(this.counter % 11);
+                    this.rollContainer.appendChild(cardZero);
+
                 };
 
-
                 this.isoCard += this.card;
+                if (this.isoCard === 2800) { this.isoCard = 280; };
+            } else {
 
-            } else if (this.rollContainer.scrollTop === 0) {
-                this.counter = 0;
-                this.isoCard = this.card;
-                this.card = null;
             };
-
             //console.log(this.rollContainer.scrollHeight); // 3160
             //console.log(this.rollContainer.scrollTop); // 2700
         });
