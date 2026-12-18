@@ -437,7 +437,7 @@ const mainData = {
             ]
         },
         {
-            "UI_DisplayActive": { "UI_control": "activeGame", "active": true, "id_code": "addSettings" },
+            "UI_DisplayActive": { "UI_control": "activeGame", "active": true, "id_code": "addSettings", 'parentID': "#pokerMain" },
             "functionName": "pokerGameStart",
             "functionEvent": "initiationGame"
         }

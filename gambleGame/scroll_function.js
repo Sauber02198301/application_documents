@@ -2,6 +2,9 @@
 
 const pokerGameStart = {
 
+    mainPokerRoll: null,
+    childElement: null,
+
     activeGame: null,
     rollContainer: null,
 
@@ -91,7 +94,7 @@ const pokerGameStart = {
                 } else {
 
                     this.counter++;
-                    //if (this.counter === Number(maxCardLength)) { this.counter = 0; this.card = 280 };
+                    if (this.counter === Number(maxCardLength)) { this.counter = 0; this.card = 280 };
                     console.log(this.counter % 11);
                     this.rollContainer.appendChild(cardZero);
 
@@ -110,11 +113,11 @@ const pokerGameStart = {
     initiationGame(gameSettings) {
         console.log(gameSettings);
 
-        const { UI_control = null, active = null, id_code = null } = gameSettings;
+        const { UI_control = null, active = null, id_code = null, parentID = null } = gameSettings;
 
         if (!id_code) { return };
 
-        console.log(UI_control, active, id_code);
+        console.log(UI_control, active, id_code, parentID);
 
         if (this[UI_control] === null) {
             this[UI_control] = active;
@@ -122,6 +125,11 @@ const pokerGameStart = {
         else {
 
         };
+        if (!this.mainPokerRoll && !this.childElement) { 
+            this.mainPokerRoll = document.querySelector(parentID); 
+            //this.childElement = 
+        };
+        console.log(this.mainPokerRoll);
         this.rollContainer = document.querySelector(`.${id_code}`);
         this.eventFunctionActive()
         console.log(this.activeGame, this.rollContainer);

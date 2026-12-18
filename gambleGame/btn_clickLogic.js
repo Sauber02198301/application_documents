@@ -21,7 +21,7 @@ parentBody.addEventListener('click', (t) => {
                     'UI_DisplayActive': {
                         'UI_control': 'pokerGameActive',
                         'active': true,
-                        'id_code': String(btnPrimaryEvent.id)
+                        'id_code': String(btnPrimaryEvent.id),
                     },
                     "functionName": "UI_DISPLAY_area",
                     "functionEvent": "UI_toReadout_function"
