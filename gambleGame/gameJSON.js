@@ -437,7 +437,7 @@ const mainData = {
             ]
         },
         {
-            "UI_DisplayActive": { "UI_control": "activeGame", "active": true, "id_code": "addSettings", 'parentID': "#pokerMain" },
+            "UI_DisplayActive": { "UI_control": "activeGame", "active": true, "id_code": "addSettings", "rollOne": "#roll_zeroBox", "rollTwo": "#roll_OneBox", "rollThree": "#roll_TwoBox", "rollFour": "#roll_ThreeBox", "rollFive": "#roll_FourBox"},
             "functionName": "pokerGameStart",
             "functionEvent": "initiationGame"
         }

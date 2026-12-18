@@ -2,8 +2,11 @@
 
 const pokerGameStart = {
 
-    mainPokerRoll: null,
-    childElement: null,
+    roll_one: null,
+    roll_two: null,
+    roll_three: null,
+    roll_four: null,
+    roll_five: null,
 
     activeGame: null,
     rollContainer: null,
@@ -110,14 +113,47 @@ const pokerGameStart = {
         });
     },
 
+
+    eventFunctionZero() {
+
+        this.roll_one.addEventListener('scroll', () => {
+            console.log(this.roll_one);
+        });
+
+    },
+
+    eventFunctionOne() {
+        this.roll_two.addEventListener('scroll', () => {
+            console.log(this.roll_two);
+        });
+    },
+
+    eventFunctionTwo() {
+
+        this.roll_three.addEventListener('scroll', () => {
+            console.log(this.roll_three);
+        });
+
+    },
+
+    eventFunctionThree() {
+
+    },
+
+    eventFunctionFour() {
+
+    },
+
+
+
     initiationGame(gameSettings) {
         console.log(gameSettings);
 
-        const { UI_control = null, active = null, id_code = null, parentID = null } = gameSettings;
+        const { UI_control = null, active = null, id_code = null, rollOne, rollTwo, rollThree, rollFour, rollFive } = gameSettings;
 
         if (!id_code) { return };
 
-        console.log(UI_control, active, id_code, parentID);
+        console.log(UI_control, active, id_code, rollOne, rollTwo, rollThree, rollFour, rollFive);
 
         if (this[UI_control] === null) {
             this[UI_control] = active;
@@ -125,14 +161,27 @@ const pokerGameStart = {
         else {
 
         };
-        if (!this.mainPokerRoll && !this.childElement) { 
-            this.mainPokerRoll = document.querySelector(parentID); 
-            //this.childElement = 
+
+        if (!rollOne || !rollTwo || !rollThree || !rollFour || !rollFive) {  
+
+        } else {
+            this.roll_one = document.querySelector(rollOne);
+            this.roll_two = document.querySelector(rollTwo);
+            this.roll_three = document.querySelector(rollThree);
+            this.roll_four = document.querySelector(rollFour);
+            this.roll_five = document.querySelector(rollFive);
         };
+        console.log(this.roll_one, this.roll_two, this.roll_three, this.roll_four, this.roll_five);
+
         console.log(this.mainPokerRoll);
         this.rollContainer = document.querySelector(`.${id_code}`);
-        this.eventFunctionActive()
-        console.log(this.activeGame, this.rollContainer);
+        this.eventFunctionActive();
+        this.eventFunctionZero();
+        this.eventFunctionOne();
+        this.eventFunctionTwo();
+        this.eventFunctionThree();
+        //this.eventFunctionParent();
+        //console.log(this.activeGame, this.rollContainer);
 
         /*
 
