@@ -82,6 +82,8 @@ const pokerGameStart = {
             * - Spielauswertung implementieren.
             */
 
+
+
             let cardZero = this.rollContainer.children[0];
             const maxCardLength = this.rollContainer.children.length;
 
@@ -112,36 +114,209 @@ const pokerGameStart = {
             //console.log(this.rollContainer.scrollTop); // 2700
         });
     },
-
+    /*
+     * TODO – 19.12.2026
+     *
+     * Zunächst mit Stift und Papier einen Lösungsweg erarbeiten.
+     *
+     * - Eine gemeinsame Funktion für alle fünf Walzen entwickeln.
+     * - Jede Walze soll ihren eigenen unabhängigen Counter besitzen.
+     * - Counter innerhalb der Funktion, aber außerhalb
+     *   des EventListener-Callbacks deklarieren.
+     * - Prüfen, ob der Counter durch eine Closure erhalten bleibt.
+     * - Überlegen, wie der Counter später zurückgesetzt werden kann.
+     * - Erneut mit event.target und event.currentTarget beschäftigen.
+     * - Zunächst zwei Walzen unabhängig voneinander testen.
+     * - Ergebnisse über console.log() kontrollieren.
+     *
+     * Erst wenn die Ereignissteuerung und die Counter funktionieren,
+     * die eigentliche Rotationslogik übertragen.
+     *
+     * Wichtig:
+     * Keep it simple!
+     * Nicht zu weit vorausdenken.
+     * Schritt für Schritt entwickeln, testen und verstehen.
+     */
 
     eventFunctionZero() {
 
+        const cardHeight = this.roll_one.clientHeight;
+        let maxRollHeight = this.roll_one.scrollHeight;
+        const maxCardLength = this.roll_one.children.length;
+
+
+        let countOut = 0;
+        let countIn = 1
+        let currentCount = cardHeight;
+
         this.roll_one.addEventListener('scroll', () => {
-            console.log(this.roll_one);
+
+            let cardZero = this.roll_one.children[this.counter];
+
+            if (this.roll_one.scrollTop >= currentCount) {
+                currentCount += cardHeight;
+                console.log(this.roll_one.scrollTop, currentCount);
+
+                countIn++;
+                this.roll_one.appendChild(cardZero);
+                console.log(typeof this.roll_one.scrollTop, typeof currentCount);
+                console.log(this.roll_one.scrollTop - currentCount);
+            };
+
+            if (countIn === maxCardLength || currentCount === maxRollHeight) {
+                console.log(countIn, currentCount);
+                countIn = 1;
+                countOut++;
+                currentCount = cardHeight;
+            };
+
         });
 
     },
 
     eventFunctionOne() {
+
+        const cardHeight = this.roll_two.clientHeight;
+        let maxRollHeight = this.roll_two.scrollHeight;
+        const maxCardLength = this.roll_two.children.length;
+
+
+        let countOut = 0;
+        let countIn = 1
+        let currentCount = cardHeight;
+
         this.roll_two.addEventListener('scroll', () => {
             console.log(this.roll_two);
+            let cardZero = this.roll_two.children[this.counter];
+
+            if (this.roll_two.scrollTop >= currentCount) {
+                currentCount += cardHeight;
+                console.log(this.roll_two.scrollTop, currentCount);
+
+                countIn++;
+                this.roll_two.appendChild(cardZero);
+                console.log(typeof this.roll_two.scrollTop, typeof currentCount);
+                console.log(this.roll_two.scrollTop - currentCount);
+            };
+
+            if (countIn === maxCardLength || currentCount === maxRollHeight) {
+                console.log(countIn, currentCount);
+                countIn = 1;
+                countOut++;
+                currentCount = cardHeight;
+            };
+
         });
     },
 
     eventFunctionTwo() {
 
+        const cardHeight = this.roll_three.clientHeight;
+        let maxRollHeight = this.roll_three.scrollHeight;
+        const maxCardLength = this.roll_three.children.length;
+
+
+        let countOut = 0;
+        let countIn = 1
+        let currentCount = cardHeight;
+
         this.roll_three.addEventListener('scroll', () => {
             console.log(this.roll_three);
+
+            let cardZero = this.roll_three.children[this.counter];
+
+            if (this.roll_three.scrollTop >= currentCount) {
+                currentCount += cardHeight;
+                console.log(this.roll_three.scrollTop, currentCount);
+
+                countIn++;
+                this.roll_three.appendChild(cardZero);
+                console.log(typeof this.roll_three.scrollTop, typeof currentCount);
+                console.log(this.roll_three.scrollTop - currentCount);
+            };
+
+            if (countIn === maxCardLength || currentCount === maxRollHeight) {
+                console.log(countIn, currentCount);
+                countIn = 1;
+                countOut++;
+                currentCount = cardHeight;
+            };
+
         });
 
     },
 
     eventFunctionThree() {
 
+        const cardHeight = this.roll_four.clientHeight;
+        let maxRollHeight = this.roll_four.scrollHeight;
+        const maxCardLength = this.roll_four.children.length;
+
+
+        let countOut = 0;
+        let countIn = 1
+        let currentCount = cardHeight;
+
+        this.roll_four.addEventListener('scroll', () => {
+
+            console.log(this.roll_four);
+
+            let cardZero = this.roll_four.children[this.counter];
+
+            if (this.roll_four.scrollTop >= currentCount) {
+                currentCount += cardHeight;
+                console.log(this.roll_four.scrollTop, currentCount);
+
+                countIn++;
+                this.roll_four.appendChild(cardZero);
+                console.log(typeof this.roll_four.scrollTop, typeof currentCount);
+                console.log(this.roll_four.scrollTop - currentCount);
+            };
+
+            if (countIn === maxCardLength || currentCount === maxRollHeight) {
+                console.log(countIn, currentCount);
+                countIn = 1;
+                countOut++;
+                currentCount = cardHeight;
+            };
+
+        });
     },
 
     eventFunctionFour() {
 
+        const cardHeight = this.roll_five.clientHeight;
+        let maxRollHeight = this.roll_five.scrollHeight;
+        const maxCardLength = this.roll_five.children.length;
+
+
+        let countOut = 0;
+        let countIn = 1
+        let currentCount = cardHeight;
+
+        this.roll_five.addEventListener('scroll', () => {
+            console.log(this.roll_five);
+
+            let cardZero = this.roll_five.children[this.counter];
+
+            if (this.roll_five.scrollTop >= currentCount) {
+                currentCount += cardHeight;
+                console.log(this.roll_five.scrollTop, currentCount);
+
+                countIn++;
+                this.roll_five.appendChild(cardZero);
+                console.log(typeof this.roll_five.scrollTop, typeof currentCount);
+                console.log(this.roll_five.scrollTop - currentCount);
+            };
+
+            if (countIn === maxCardLength || currentCount === maxRollHeight) {
+                console.log(countIn, currentCount);
+                countIn = 1;
+                countOut++;
+                currentCount = cardHeight;
+            };
+
+        });
     },
 
 
@@ -162,7 +337,7 @@ const pokerGameStart = {
 
         };
 
-        if (!rollOne || !rollTwo || !rollThree || !rollFour || !rollFive) {  
+        if (!rollOne || !rollTwo || !rollThree || !rollFour || !rollFive) {
 
         } else {
             this.roll_one = document.querySelector(rollOne);
@@ -171,15 +346,16 @@ const pokerGameStart = {
             this.roll_four = document.querySelector(rollFour);
             this.roll_five = document.querySelector(rollFive);
         };
-        console.log(this.roll_one, this.roll_two, this.roll_three, this.roll_four, this.roll_five);
+        //console.log(this.roll_one, this.roll_two, this.roll_three, this.roll_four, this.roll_five);
 
-        console.log(this.mainPokerRoll);
-        this.rollContainer = document.querySelector(`.${id_code}`);
-        this.eventFunctionActive();
+        //console.log(this.mainPokerRoll);
+        //this.rollContainer = document.querySelector(`.${id_code}`);
+        //this.eventFunctionActive();
         this.eventFunctionZero();
         this.eventFunctionOne();
         this.eventFunctionTwo();
         this.eventFunctionThree();
+        this.eventFunctionFour();
         //this.eventFunctionParent();
         //console.log(this.activeGame, this.rollContainer);
 
