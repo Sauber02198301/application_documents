@@ -64,6 +64,16 @@ parentBody.addEventListener('click', (t) => {
                 creatorTextArea.counterFunction();
                 break;
 
+            case 'btnStart':
+                if (pokerGameStart.startBtn) {
+                    console.log('active');
+                    pokerGameStart.btnClickFunction(true);
+                } else {
+                    console.log('notActive');
+                }
+                
+
+                break;
             default: break;
         };
     };

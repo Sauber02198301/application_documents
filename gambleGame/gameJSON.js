@@ -361,7 +361,7 @@ const mainData = {
                             "children": [
                                 {
                                     "createElement": "button",
-                                    "classList": ["flex_row", "btn", "btn_secondary", "pokerGameBtn_browser", "pokerGameBtnMobil"],
+                                    "classList": ["flex_row", "btn", "btnSecondary", "pokerGameBtn_browser", "pokerGameBtnMobil"],
                                     "addClassList": ["gameBtnPokerStyle"],
                                     "id_code": "btnStart",
                                     "dataset": "eventBtnStart",
@@ -437,7 +437,19 @@ const mainData = {
             ]
         },
         {
-            "UI_DisplayActive": { "UI_control": "activeGame", "active": true, "id_code": "addSettings", "rollOne": "#roll_zeroBox", "rollTwo": "#roll_OneBox", "rollThree": "#roll_TwoBox", "rollFour": "#roll_ThreeBox", "rollFive": "#roll_FourBox"},
+            "UI_DisplayActive": { 
+                "UI_control": "activeGame", 
+                "active": true, 
+                "id_code": ["#roll_zeroBox", "#roll_OneBox", "#roll_TwoBox", "#roll_ThreeBox", "#roll_FourBox"], 
+                "scrollLoop": "infinityScrollLoop", 
+                "gameActive": true, 
+                "intervalLoop": "btnIntervalColor",
+                "intervalSettings": {
+                    "cssSett": "intervalActive",
+                    "intervalTime": 1500,
+                    "textDOM": ".textGameBtn_browser"
+                }
+            },
             "functionName": "pokerGameStart",
             "functionEvent": "initiationGame"
         }

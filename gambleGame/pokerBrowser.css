@@ -81,6 +81,11 @@
     padding: 0.155em;
 }
 
+.intervalActive {
+    color: #b8860b;
+    scale: 1.12;
+}
+
 .introductionText {
     color: #e59600;
     font-size: 2.155rem;

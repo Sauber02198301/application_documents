@@ -2,375 +2,119 @@
 
 const pokerGameStart = {
 
-    roll_one: null,
-    roll_two: null,
-    roll_three: null,
-    roll_four: null,
-    roll_five: null,
+    startBtn: false,
+    
+    zeroNumber: 0,
+    gameSett: null,
 
-    activeGame: null,
-    rollContainer: null,
+    id_element: null,
+    scrollFuncName: null,
 
-    counter: 0,
-    isoCard: 0,
-    card: null,
+    stopInterval: null,
+    intervalSet: null,
 
+    infinityScrollLoop(divObject) {
+        console.log(divObject);
+        if (!divObject) { return console.error('404'); };
+        const domContent = document.querySelector(divObject);
+        console.log(domContent);
 
-    eventFunctionActive() {
-        this.rollContainer.addEventListener('scroll', (t) => {
+        const cardHeight = domContent.clientHeight;
+        let maxHeight = domContent.scrollHeight;
+        const maxCard_content = domContent.children.length;
+        console.log(cardHeight, maxHeight, maxCard_content);
 
-            //console.log(this.rollContainer.scrollHeight); // 3160
-            //console.log(this.rollContainer.scrollTop); // 2700
-            //console.log(this.rollContainer.clientHeight); // 460
+        let countOut = 0;
+        let countIn = 1
+        let currentCount = cardHeight;
+        console.log(countOut, countIn, currentCount);
 
-            /*
-                this.rollContainer.contains => function's output to the console
-                this.rollContainer.contains('.pokerCardStyle') => scroll_function.js:27 Uncaught TypeError: Failed to execute 'contains' on 'Node': parameter 1 is not of type 'Node'. at HTMLDivElement.<anonymous> (scroll_function.js:27:44)
-                this.rollContainer.contains('pokerCardStyle') => scroll_function.js:28 Uncaught TypeError: Failed to execute 'contains' on 'Node': parameter 1 is not of type 'Node'. at HTMLDivElement.<anonymous> (scroll_function.js:28:44)
-                this.rollContainer.child.contains('pokerCardStyle')  => undefined
-                this.rollContainer.length => undefined
-                this.rollContainer.children[0] => caroTwo
-                this.rollContainer.children[10] => kingKross
-                this.rollContainer.children[11] => undefined
-                this.rollContainer.children.length => 11
+        domContent.addEventListener('scroll', () => {
+            let zeroCard = domContent.children[this.zeroNumber]
+            console.log(domContent.scrollTop, zeroCard);
 
-                Mehrere möglichkeiten das erste element mit shift zu entfernen funktionieren nicht oder zum mindestens da man es einsehen kann. 
+            if (domContent.scrollTop >= currentCount) {
+                currentCount += cardHeight;
 
-                hier sind die roh daten wichtig ich muss eine unendliche drehbare koordination schafen brauche ich den zähler noch ja aber der soll dann nur noch die umdrehungen 
-                zählen und dann bei einer kompletten umrundung +1 gehen wieviel runden ich drehen lasse entscheide ich spontan. 
+                countIn++;
+                domContent.appendChild(zeroCard);
 
-                if (this.rollContainer.scrollTop >= this.isoCard) {
-                    if (this.card === null) {
+            };
 
-                        this.card += this.isoCard
-                        this.counter++;
-                        this.rollContainer.appendChild(cardZero);
-   
-                    } else {
+            if (countIn === maxCard_content || currentCount === maxHeight) {
+                console.log(countIn, currentCount);
+                countIn = 1;
+                countOut++;
+                currentCount = cardHeight;
+            };
 
-                        this.counter++;
-                        //if (this.counter === Number(maxCardLength)) { this.counter = 0; this.card = 280 };
-                        this.rollContainer.appendChild(cardZero);
-                    
-                    };
-           
-                    this.isoCard += this.card;
-                    if (this.isoCard === 2800) { this.isoCard = 280; };
-                } else {
+        });
+    },
 
-                };
+    btnIntervalColor(settings) {
+        console.log(settings);
+        if (!this.intervalSet) { this.intervalSet = structuredClone(settings);}
+        const {cssSett, intervalTime, textDOM} = this.intervalSet;
+        console.log(cssSett, intervalTime, textDOM);
 
-                der hat 73 umdrehungen gemacht das heist 10 card 73 / 10 mit floor = 7 es wird die kreuz 9 angezeigt
+        const text_dom = document.querySelector(textDOM);
+        
+        this.stopInterval = setInterval(() => {
 
-
-            */
-            /*
-            * TODO – 11.12.2026
-            *
-            * - Startbutton in die Benutzeroberfläche integrieren.
-            * - Automatische Walzenrotation per Klick aktivieren.
-            * - Start- und Stoppverhalten kontrollieren.
-            * - Sichtbare Karte nach dem Stillstand ermitteln.
-            * - Kartenposition mit Modulo überprüfen.
-            * - Kartenanzahl dynamisch berücksichtigen.
-            *
-            * Später:
-            * - Automatische Rotation auf alle fünf Walzen übertragen.
-            * - Zufallsverhalten der einzelnen Walzen untersuchen.
-            * - Häufigkeitsverteilung der Karten überprüfen.
-            * - Ergebnisse mit der Kartenbibliothek abgleichen.
-            * - Spielauswertung implementieren.
-            */
-
-
-
-            let cardZero = this.rollContainer.children[0];
-            const maxCardLength = this.rollContainer.children.length;
-
-            // ich habe cardZero erschaffen das er die erste position nimmt 
-
-            if (this.rollContainer.scrollTop >= this.isoCard) {
-                if (this.card === null) {
-
-                    this.card += this.isoCard
-                    this.counter++;
-                    this.rollContainer.appendChild(cardZero);
-
-                } else {
-
-                    this.counter++;
-                    if (this.counter === Number(maxCardLength)) { this.counter = 0; this.card = 280 };
-                    console.log(this.counter % 11);
-                    this.rollContainer.appendChild(cardZero);
-
-                };
-
-                this.isoCard += this.card;
-                if (this.isoCard === 2800) { this.isoCard = 280; };
+            if (text_dom.classList.toggle(cssSett)) {
+                console.log(1)
+                text_dom.classList.add(cssSett);
             } else {
+                console.log(0);
+                text_dom.classList.remove(cssSett);
+            }
+            console.log('interval');
 
-            };
-            //console.log(this.rollContainer.scrollHeight); // 3160
-            //console.log(this.rollContainer.scrollTop); // 2700
-        });
-    },
-    /*
-     * TODO – 19.12.2026
-     *
-     * Zunächst mit Stift und Papier einen Lösungsweg erarbeiten.
-     *
-     * - Eine gemeinsame Funktion für alle fünf Walzen entwickeln.
-     * - Jede Walze soll ihren eigenen unabhängigen Counter besitzen.
-     * - Counter innerhalb der Funktion, aber außerhalb
-     *   des EventListener-Callbacks deklarieren.
-     * - Prüfen, ob der Counter durch eine Closure erhalten bleibt.
-     * - Überlegen, wie der Counter später zurückgesetzt werden kann.
-     * - Erneut mit event.target und event.currentTarget beschäftigen.
-     * - Zunächst zwei Walzen unabhängig voneinander testen.
-     * - Ergebnisse über console.log() kontrollieren.
-     *
-     * Erst wenn die Ereignissteuerung und die Counter funktionieren,
-     * die eigentliche Rotationslogik übertragen.
-     *
-     * Wichtig:
-     * Keep it simple!
-     * Nicht zu weit vorausdenken.
-     * Schritt für Schritt entwickeln, testen und verstehen.
-     */
-
-    eventFunctionZero() {
-
-        const cardHeight = this.roll_one.clientHeight;
-        let maxRollHeight = this.roll_one.scrollHeight;
-        const maxCardLength = this.roll_one.children.length;
-
-
-        let countOut = 0;
-        let countIn = 1
-        let currentCount = cardHeight;
-
-        this.roll_one.addEventListener('scroll', () => {
-
-            let cardZero = this.roll_one.children[this.counter];
-
-            if (this.roll_one.scrollTop >= currentCount) {
-                currentCount += cardHeight;
-                console.log(this.roll_one.scrollTop, currentCount);
-
-                countIn++;
-                this.roll_one.appendChild(cardZero);
-                console.log(typeof this.roll_one.scrollTop, typeof currentCount);
-                console.log(this.roll_one.scrollTop - currentCount);
-            };
-
-            if (countIn === maxCardLength || currentCount === maxRollHeight) {
-                console.log(countIn, currentCount);
-                countIn = 1;
-                countOut++;
-                currentCount = cardHeight;
-            };
-
-        });
+        }, Number(intervalTime));
 
     },
 
-    eventFunctionOne() {
+    btnClickFunction(active) {
+        console.log(active);
+        let deleteInterval = null;
 
-        const cardHeight = this.roll_two.clientHeight;
-        let maxRollHeight = this.roll_two.scrollHeight;
-        const maxCardLength = this.roll_two.children.length;
+        if (active) {
+            if (!this.id_element || !this.scrollFuncName) { return console.error('not found 404') };
+            let functionName = this.scrollFuncName;
 
-
-        let countOut = 0;
-        let countIn = 1
-        let currentCount = cardHeight;
-
-        this.roll_two.addEventListener('scroll', () => {
-            console.log(this.roll_two);
-            let cardZero = this.roll_two.children[this.counter];
-
-            if (this.roll_two.scrollTop >= currentCount) {
-                currentCount += cardHeight;
-                console.log(this.roll_two.scrollTop, currentCount);
-
-                countIn++;
-                this.roll_two.appendChild(cardZero);
-                console.log(typeof this.roll_two.scrollTop, typeof currentCount);
-                console.log(this.roll_two.scrollTop - currentCount);
+            if (!Array.isArray(this.id_element) || typeof this[functionName] !== 'function') { return console.error('error 404 function or array not found!') }
+            console.log('that is active');
+            this.id_element.forEach((arrayElement) => this[functionName](arrayElement));
+            if (this.startBtn) { 
+                this.startBtn = false; 
+                if(this.stopInterval) { clearInterval(this.stopInterval)}
             };
-
-            if (countIn === maxCardLength || currentCount === maxRollHeight) {
-                console.log(countIn, currentCount);
-                countIn = 1;
-                countOut++;
-                currentCount = cardHeight;
-            };
-
-        });
+        };
     },
-
-    eventFunctionTwo() {
-
-        const cardHeight = this.roll_three.clientHeight;
-        let maxRollHeight = this.roll_three.scrollHeight;
-        const maxCardLength = this.roll_three.children.length;
-
-
-        let countOut = 0;
-        let countIn = 1
-        let currentCount = cardHeight;
-
-        this.roll_three.addEventListener('scroll', () => {
-            console.log(this.roll_three);
-
-            let cardZero = this.roll_three.children[this.counter];
-
-            if (this.roll_three.scrollTop >= currentCount) {
-                currentCount += cardHeight;
-                console.log(this.roll_three.scrollTop, currentCount);
-
-                countIn++;
-                this.roll_three.appendChild(cardZero);
-                console.log(typeof this.roll_three.scrollTop, typeof currentCount);
-                console.log(this.roll_three.scrollTop - currentCount);
-            };
-
-            if (countIn === maxCardLength || currentCount === maxRollHeight) {
-                console.log(countIn, currentCount);
-                countIn = 1;
-                countOut++;
-                currentCount = cardHeight;
-            };
-
-        });
-
-    },
-
-    eventFunctionThree() {
-
-        const cardHeight = this.roll_four.clientHeight;
-        let maxRollHeight = this.roll_four.scrollHeight;
-        const maxCardLength = this.roll_four.children.length;
-
-
-        let countOut = 0;
-        let countIn = 1
-        let currentCount = cardHeight;
-
-        this.roll_four.addEventListener('scroll', () => {
-
-            console.log(this.roll_four);
-
-            let cardZero = this.roll_four.children[this.counter];
-
-            if (this.roll_four.scrollTop >= currentCount) {
-                currentCount += cardHeight;
-                console.log(this.roll_four.scrollTop, currentCount);
-
-                countIn++;
-                this.roll_four.appendChild(cardZero);
-                console.log(typeof this.roll_four.scrollTop, typeof currentCount);
-                console.log(this.roll_four.scrollTop - currentCount);
-            };
-
-            if (countIn === maxCardLength || currentCount === maxRollHeight) {
-                console.log(countIn, currentCount);
-                countIn = 1;
-                countOut++;
-                currentCount = cardHeight;
-            };
-
-        });
-    },
-
-    eventFunctionFour() {
-
-        const cardHeight = this.roll_five.clientHeight;
-        let maxRollHeight = this.roll_five.scrollHeight;
-        const maxCardLength = this.roll_five.children.length;
-
-
-        let countOut = 0;
-        let countIn = 1
-        let currentCount = cardHeight;
-
-        this.roll_five.addEventListener('scroll', () => {
-            console.log(this.roll_five);
-
-            let cardZero = this.roll_five.children[this.counter];
-
-            if (this.roll_five.scrollTop >= currentCount) {
-                currentCount += cardHeight;
-                console.log(this.roll_five.scrollTop, currentCount);
-
-                countIn++;
-                this.roll_five.appendChild(cardZero);
-                console.log(typeof this.roll_five.scrollTop, typeof currentCount);
-                console.log(this.roll_five.scrollTop - currentCount);
-            };
-
-            if (countIn === maxCardLength || currentCount === maxRollHeight) {
-                console.log(countIn, currentCount);
-                countIn = 1;
-                countOut++;
-                currentCount = cardHeight;
-            };
-
-        });
-    },
-
 
 
     initiationGame(gameSettings) {
+        // es hat lade problemme beim Bild aufbau, hier müsste ich eine verzögerung aufbauen quasi das a_synchrone.  
         console.log(gameSettings);
+        if (!gameSettings) { console.error('the Game Data not found!') }
+        if (!this.gameSett) { this.gameSett = structuredClone(gameSettings) };
 
-        const { UI_control = null, active = null, id_code = null, rollOne, rollTwo, rollThree, rollFour, rollFive } = gameSettings;
+        const { UI_control = null, active = null, id_code = null, scrollLoop, gameActive, intervalLoop, intervalSettings } = this.gameSett;
 
-        if (!id_code) { return };
+        console.log(UI_control, active, id_code, scrollLoop, gameActive, intervalLoop, intervalSettings);
 
-        console.log(UI_control, active, id_code, rollOne, rollTwo, rollThree, rollFour, rollFive);
+        if (!Array.isArray(id_code) || typeof this[scrollLoop] !== 'function') { return console.error('error code 404'); };
+        this.id_element = structuredClone(id_code);
+        this.scrollFuncName = scrollLoop;
+        console.log(this.id_element, this.scrollFuncName);
+        if (gameActive !== this.startBtn) {
+            this.startBtn = gameActive
+            if (typeof this[intervalLoop] !== 'function' || !intervalSettings) { console.error('function is not found'); };
 
-        if (this[UI_control] === null) {
-            this[UI_control] = active;
-        }
-        else {
-
+            this[intervalLoop](intervalSettings);
         };
+        //id_code.forEach((id_code) => this[scrollLoop](id_code));
 
-        if (!rollOne || !rollTwo || !rollThree || !rollFour || !rollFive) {
-
-        } else {
-            this.roll_one = document.querySelector(rollOne);
-            this.roll_two = document.querySelector(rollTwo);
-            this.roll_three = document.querySelector(rollThree);
-            this.roll_four = document.querySelector(rollFour);
-            this.roll_five = document.querySelector(rollFive);
-        };
-        //console.log(this.roll_one, this.roll_two, this.roll_three, this.roll_four, this.roll_five);
-
-        //console.log(this.mainPokerRoll);
-        //this.rollContainer = document.querySelector(`.${id_code}`);
-        //this.eventFunctionActive();
-        this.eventFunctionZero();
-        this.eventFunctionOne();
-        this.eventFunctionTwo();
-        this.eventFunctionThree();
-        this.eventFunctionFour();
-        //this.eventFunctionParent();
-        //console.log(this.activeGame, this.rollContainer);
-
-        /*
-
-            
-            to do:
-            - kartenhintergrund bearbeiten, 
-            - empty div einsetzen zwischen meinen karten, 
-            - dafur spieleigenschaften erstellen,
-            - scrollHeight, scrollTop, clientHeight überwachung bauen,
-            - den rollContainer anpassen auf 260 px und centrieren mit aligm-self,
-            - dann das endlos drehen bauen
-
-        */
     }
 
 };
